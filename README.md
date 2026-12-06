@@ -3,7 +3,8 @@
 **AI Product Manager & AI Product Designer (0→1 Builder)**  
 从复杂行业系统交互设计走到 AI 全栈落地 —— 擅长将高复杂度 B/G 端与多角色业务梳理为清晰产品，并借助 Coding Agent 从需求、交互一路推进至可运行首版。
 
-> **Open to Opportunities**：AI 产品经理 / AI 产品设计师（0→1 落地） · 接受远程 / 可聊一二线城市机会
+> **Open to Opportunities**：AI 产品经理 / AI 产品设计师（0→1 落地） · 接受远程 / 可聊一二线城市机会  
+> **Contact**：[1071850176@qq.com](mailto:1071850176@qq.com)
 
 ---
 
@@ -45,4 +46,4 @@
 
 ---
 
-<sub>如需完整履历、私有项目代码走查或产品演示，欢迎通过 X 私信联系。</sub>
+<sub>如需完整履历、私有项目代码走查或产品演示，欢迎发邮件至 <a href="mailto:1071850176@qq.com">1071850176@qq.com</a> 或通过 X 私信联系。</sub>
