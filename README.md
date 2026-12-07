@@ -14,8 +14,8 @@
 | Project | Type | Live / Repo | What I Built |
 | :--- | :--- | :--- | :--- |
 | **幻绘 AI** | 电商详情页生成工作台（已上线） | [在线体验](https://huanhui-ai.pages.dev/) · 私有仓（面试可演示代码） | 独立完成产品定义、交互与全栈实现（Cloudflare Pages/Functions + 支付宝支付）。设计生成前点数预估、统一积分账本、支付异步验签与防重复入账，以及任务失败自动释放冻结额度 / 结果待核对状态机。 |
-| **选车有据 · 二手车 A2A** | AI 撮合与多智能体原型（在线演示） | [演示工作台](https://used-car-a2a.pages.dev/studio) · [used-car-a2a-skill](https://github.com/iiiiihb66/used-car-a2a-skill) | Platform AI-First 架构，定义面向外部 Agent 调用的 Buyer Skill 接入协议。实现多轮预算/用途澄清、车商库存匹配与可解释推荐、基于哈希链的车辆生命周期档案完整性校验、未命中需求线索沉淀与人工接手（Human-in-the-loop）机制。 |
-| **Aurora API Hub** | 多模型路由与计费网关（开源） | [aurora-api-hub](https://github.com/iiiiihb66/aurora-api-hub) | Node.js / Cloudflare Workers 双形态 OpenAI 兼容网关原型。实现 `/v1/chat/completions`（SSE 流式与非流式）、模型倍率路由与上游故障自动熔断降级、错误脱敏与模型名掩码、单 Key 限流、对话内余额查询，以及面包多/爱发电签名二次验真防刷发卡与安全单测。 |
+| **选车有据 · 二手车 A2A** | AI 撮合与多智能体原型（PC + 移动端） | [PC 协作现场](https://used-car-a2a.pages.dev/studio) · [移动端 App](https://used-car-a2a.pages.dev/preview.html) · [博弈沙盘](https://used-car-a2a.pages.dev/arena) · [used-car-a2a-skill](https://github.com/iiiiihb66/used-car-a2a-skill) | Platform AI-First 架构，定义面向外部 Agent 调用的 Buyer Skill 接入协议。实现多轮预算/用途澄清、车商库存匹配与可解释推荐、基于哈希链的车辆生命周期档案完整性校验、未命中需求线索沉淀与人工接手（Human-in-the-loop）机制。 |
+| **Aurora API Hub** | 多模型路由与计费网关（开源） | [在线控制台](https://aurora-api-47s.pages.dev/) · [aurora-api-hub](https://github.com/iiiiihb66/aurora-api-hub) | Node.js / Cloudflare Workers 双形态 OpenAI 兼容网关原型。实现 `/v1/chat/completions`（SSE 流式与非流式）、模型倍率路由与上游故障自动熔断降级、错误脱敏与模型名掩码、单 Key 限流、对话内余额查询，以及面包多/爱发电签名二次验真防刷发卡与安全单测。 |
 | **青瓷云塔 · 万圣夜** | 3D 交互体验（开源 · Kiroween 2026） | [在线试玩](https://celadon-cloud-tower.pages.dev) · [celadon-cloud-tower](https://github.com/iiiiihb66/celadon-cloud-tower) | Three.js + TypeScript + Vite 构建的桌面端 3D 东方云塔漫游与点灯体验，验证从手绘美术设定到实时 WebGL 交互产品的完整交付。 |
 
 ---
