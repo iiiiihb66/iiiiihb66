@@ -4,6 +4,7 @@
 从复杂行业系统交互设计走到 AI 全栈落地 —— 擅长将高复杂度 B/G 端与多角色业务梳理为清晰产品，并借助 Coding Agent 从需求、交互一路推进至可运行首版。
 
 > **Open to Opportunities**：AI 产品经理 / AI 产品设计师（0→1 落地） · 接受远程 / 可聊一二线城市机会  
+> **Portfolio**：[梦境交互作品集](https://fhb-dream-showcase.pages.dev) · [七案例双语 Showreel](https://fhb-showreel.pages.dev)  
 > **Contact**：[1071850176@qq.com](mailto:1071850176@qq.com)
 
 ---
@@ -16,6 +17,17 @@
 | **选车有据 · 二手车 A2A** | AI 撮合与多智能体原型（在线演示） | [演示工作台](https://used-car-a2a.pages.dev/studio) · [used-car-a2a-skill](https://github.com/iiiiihb66/used-car-a2a-skill) | Platform AI-First 架构，定义面向外部 Agent 调用的 Buyer Skill 接入协议。实现多轮预算/用途澄清、车商库存匹配与可解释推荐、基于哈希链的车辆生命周期档案完整性校验、未命中需求线索沉淀与人工接手（Human-in-the-loop）机制。 |
 | **Aurora API Hub** | 多模型路由与计费网关（开源） | [aurora-api-hub](https://github.com/iiiiihb66/aurora-api-hub) | Node.js / Cloudflare Workers 双形态 OpenAI 兼容网关原型。实现 `/v1/chat/completions`（SSE 流式与非流式）、模型倍率路由与上游故障自动熔断降级、错误脱敏与模型名掩码、单 Key 限流、对话内余额查询，以及面包多/爱发电签名二次验真防刷发卡与安全单测。 |
 | **青瓷云塔 · 万圣夜** | 3D 交互体验（开源 · Kiroween 2026） | [在线试玩](https://celadon-cloud-tower.pages.dev) · [celadon-cloud-tower](https://github.com/iiiiihb66/celadon-cloud-tower) | Three.js + TypeScript + Vite 构建的桌面端 3D 东方云塔漫游与点灯体验，验证从手绘美术设定到实时 WebGL 交互产品的完整交付。 |
+
+---
+
+## Live Portfolios & Interactive Sites（Cloudflare Pages）
+
+| Site | Live URL | Highlights |
+| :--- | :--- | :--- |
+| **梦境交互作品集** | [fhb-dream-showcase.pages.dev](https://fhb-dream-showcase.pages.dev) | 交互、智能体与三维视觉实验作品档案（加载快，适合快速浏览设计质感与动效）。 |
+| **七案例双语 Showreel** | [fhb-showreel.pages.dev](https://fhb-showreel.pages.dev) | 中英双语七案例专业讲解版产品设计与 AI 实践作品集（内容详尽，推荐桌面端查看）。 |
+| **肉牛产业数字化大屏** | [beef-platform.pages.dev](https://beef-platform.pages.dev) | 复杂数据可视化大屏与牛只多特征 AI 身份核验场景展示原型。 |
+| **游戏实验启动台** | [game-arcade-aoc.pages.dev](https://game-arcade-aoc.pages.dev) | 20 款在线可玩网页交互与小游戏实验合集，验证快速前端与交互原型交付能力。 |
 
 ### More Public Repos
 - [`motion-director-skill`](https://github.com/iiiiihb66/motion-director-skill) — 代码驱动的 WebGL / Three.js / Canvas2D 动态视觉与解说工作台。
